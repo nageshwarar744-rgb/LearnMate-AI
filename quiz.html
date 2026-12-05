@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>LearnMate AI Quiz</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #eef2ff;
+      padding: 20px;
+    }
+    .container {
+      max-width: 600px;
+      margin: auto;
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+    }
+    h1 { color: #303f9f; text-align: center; }
+    .question {
+      border-bottom: 1px solid #ddd;
+      padding: 15px 0;
+    }
+    button {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0;
+      border: 1px solid #aaa;
+      border-radius: 8px;
+      background: #f5f5ff;
+      font-size: 16px;
+    }
+    button:disabled { opacity: 0.8; }
+    .explanation { color: #333; }
+    #result {
+      text-align: center;
+      font-size: 20px;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  
+<div class="container">
+
+  <div style="font-size:55px; text-align:center; margin-bottom:10px;">
+    📘✨
+  </div>
+
+  <h1>LearnMate AI Quiz</h1>
+
+<div class="container">
+  <h1>🎓 LearnMate AI Quiz</h1>
+  <p>HTML and CSS Practice – 10 Questions</p>
+  <div id="quiz"></div>
+  <div id="result"></div>
+</div>
+
+<script>
+const questions = [
+{
+q: "1. What is HTML used for?",
+o: ["Creating webpage structure", "Styling webpages", "Managing databases", "Editing videos"],
+a: 0,
+e: "HTML creates the structure of a webpage, such as headings, paragraphs and images."
+},
+{
+q: "2. What is CSS used for?",
+o: ["Creating databases", "Styling webpages", "Writing emails", "Storing files"],
+a: 1,
+e: "CSS controls the design of a webpage, including colours, fonts and layout."
+},
+{
+q: "3. What does HTML stand for?",
+o: ["Hyper Text Markup Language", "High Text Machine Language", "Home Tool Markup Language", "Hyper Transfer Main Language"],
+a: 0,
+e: "HTML stands for Hyper Text Markup Language."
+},
+{
+q: "4. Which tag creates the largest heading?",
+o: ["<p>", "<h1>", "<br>", "<img>"],
+a: 1,
+e: "The h1 tag creates the largest heading. HTML headings range from h1 to h6."
+},
+{
+q: "5. Which tag creates a paragraph?",
+o: ["<p>", "<h1>", "<img>", "<button>"],
+a: 0,
+e: "The p tag is used to write paragraphs on a webpage."
+},
+{
+q: "6. Which tag adds an image?",
+o: ["<photo>", "<image>", "<img>", "<pic>"],
+a: 2,
+e: "The img tag displays an image. It commonly uses the src attribute for the image location."
+},
+{
+q: "7. Which CSS property changes text colour?",
+o: ["background", "font-size", "color", "margin"],
+a: 2,
+e: "The color property changes the colour of text."
+},
+{
+q: "8. Which CSS property changes background colour?",
+o: ["background-color", "text-size", "margin", "padding"],
+a: 0,
+e: "The background-color property changes the background colour of an element."
+},
+{
+q: "9. Which HTML tag creates a button?",
+o: ["<p>", "<button>", "<h2>", "<body>"],
+a: 1,
+e: "The button tag creates a clickable button on a webpage."
+},
+{
+q: "10. Which HTML tag creates a link?",
+o: ["<a>", "<p>", "<h1>", "<div>"],
+a: 0,
+e: "The a tag creates a hyperlink. The href attribute specifies its destination."
+}
+];
+
+let score = 0;
+let answered = 0;
+const quiz = document.getElementById("quiz");
+
+questions.forEach((item, index) => {
+  const section = document.createElement("div");
+  section.className = "question";
+
+  const heading = document.createElement("h3");
+  heading.textContent = item.q;
+  section.appendChild(heading);
+
+  const feedback = document.createElement("p");
+  feedback.className = "explanation";
+
+  item.o.forEach((option, i) => {
+    const btn = document.createElement("button");
+    btn.textContent = String.fromCharCode(65 + i) + ") " + option;
+
+    btn.onclick = function() {
+      if (section.dataset.answered) return;
+      section.dataset.answered = "yes";
+      answered++;
+
+      if (i === item.a) {
+        score++;
+        feedback.textContent = "✅ Correct! " + item.e;
+      } else {
+        feedback.textContent = "❌ Incorrect. Correct answer: " +
+          String.fromCharCode(65 + item.a) + ") " +
+          item.o[item.a] + ". " + item.e;
+      }
+
+      section.querySelectorAll("button").forEach(b => b.disabled = true);
+
+      if (answered === questions.length) {
+        document.getElementById("result").textContent =
+          "🎉 Your Score: " + score + " / 10";
+        localStorage.setItem("quizScore", score);
+result.innerHTML = `Your Score: ${score} / 10`;
+      }
+    };
+
+    section.appendChild(btn);
+  });
+
+  section.appendChild(feedback);
+  quiz.appendChild(section);
+});
+</script>
+</body>
+</html>
+<div class="progress-card">
+    <h2>📝 Quiz Results</h2>
+    <p id="quizResult">No quiz completed yet.</p>
+</div>
+
+<script>
+    const savedScore = localStorage.getItem("quizScore");
+
+    if (savedScore !== null) {
+        document.getElementById("quizResult").innerText =
+            "Your Latest Quiz Score: " + savedScore + " / 10";
+    }
+</script>

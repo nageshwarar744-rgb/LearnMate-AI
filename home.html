@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LearnMate AI</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f6ff;
+  color: #202044;
+}
+
+header {
+  background: linear-gradient(135deg, #5146e5, #8174ff);
+  color: white;
+  padding: 30px 22px;
+  border-radius: 0 0 28px 28px;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+header p {
+  color: #eeeeff;
+  line-height: 1.5;
+}
+
+main {
+  padding: 22px 18px 90px;
+}
+
+h2 {
+  font-size: 21px;
+}
+
+.card {
+  background: white;
+  margin: 16px 0;
+  padding: 22px;
+  border-radius: 20px;
+  box-shadow: 0 5px 18px #22222210;
+}
+
+.card h3 {
+  font-size: 19px;
+}
+
+.card p {
+  color: #77778c;
+  line-height: 1.5;
+}
+
+button {
+  background: #594ce8;
+  color: white;
+  border: none;
+  padding: 13px 20px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+button:active {
+  opacity: 0.8;
+}
+
+.bottom {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: white;
+  display: flex;
+  justify-content: space-around;
+  padding: 17px 5px;
+  box-shadow: 0 -3px 15px #00000010;
+}
+
+.bottom a {
+  color: #594ce8;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">🚀 LearnMate AI</div>
+  <h1>Learn Without Limits</h1>
+  <p>Your future starts with learning something new today.</p>
+</header>
+
+<main>
+
+  <h2>Welcome Back! 👋</h2>
+  <p>Choose what you want to learn.</p>
+
+  <div class="card">
+    <h3>💻 Learn Coding</h3>
+    <p>Learn HTML, CSS, JavaScript and programming.</p>
+<button onclick="window.location.href='lesson1.html'">
+    Lesson 1 - HTML Basics
+</button>
+
+<button onclick="window.location.href='lesson2.html'">
+    Lesson 2 - CSS Basics
+</button>
+
+<button onclick="window.location.href='lesson3.html'">
+    Lesson 3 - JavaScript Basics
+</button>
+    <button onclick="window.location.href='lesson4.html'">
+    Lesson 4 - HTML Forms
+</button>
+
+<button onclick="window.location.href='lesson5.html'">
+    Lesson 5 - HTML Tables
+</button>
+
+<button onclick="window.location.href='lesson6.html'">
+    Lesson 6 - CSS Colors
+</button>
+
+<button onclick="window.location.href='lesson7.html'">
+    Lesson 7 - JavaScript Functions
+</button>
+
+<button onclick="window.location.href='lesson8.html'">
+    Lesson 8 - JavaScript Events
+</button>
+
+<button onclick="window.location.href='lesson9.html'">
+    Lesson 9 - First Website
+</button>
+
+<button onclick="window.location.href='lesson10.html'">
+    Lesson 10 - Final Project
+</button>
+<button onclick="window.location.href='register.html'">
+    Student Registration
+</button>
+  </div>
+<button onclick="window.location.href='login.html'">
+    Student Login
+</button>
+  <button onclick="window.location.href='dashboard.html'">
+    Student Dashboard
+  </button>
+  <button onclick="window.location.href='progress.html'">
+    My Course Progress
+  </button>
+  <button onclick="window.location.href='certificate.html'">
+    My Certificate
+  </button>
+  <div class="card">
+    <h3>📚 Learn English</h3>
+    <p>Improve your English speaking and writing.</p>
+    <button onclick="openLesson('English')">
+      Start Learning
+    </button>
+  </div>
+
+  <div class="card">
+    <h3>🤖 AI Assistant</h3>
+    <p>Explore artificial intelligence and smart learning.</p>
+    <button onclick="openLesson('AI Assistant')">
+      Explore
+    </button>
+  </div>
+
+  <div class="card">
+    <h3>🎯 Daily Practice</h3>
+    <p>Practice every day and improve your skills.</p>
+    <button onclick="openLesson('Daily Practice')">
+      Start Practice
+    </button>
+  </div>
+
+</main>
+
+<nav class="bottom">
+  <a href="#">🏠 Home</a>
+  <a href="#coding">💻 Learn</a>
+  <a href="#practice">🎯 Practice</a>
+  <a href="#profile">👤 Profile</a>
+</nav>
+
+<script>
+function openLesson(subject) {
+  alert("Welcome to " + subject + "!");
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightyellow;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .box {
+            background-color: white;
+            padding: 25px;
+            border-radius: 15px;
+            max-width: 350px;
+            margin: auto;
+        }
+
+        input {
+            width: 90%;
+            padding: 12px;
+            margin: 10px;
+            border: 1px solid gray;
+            border-radius: 8px;
+        }
+
+        button {
+            background-color: purple;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+<div class="box">
+
+    <div style="font-size:55px; margin-bottom:10px;">
+        📘✨
+    </div>
+
+    <h1>LearnMate AI</h1>
+    <h2>Student Registration</h2>
+    <div class="box">
+        <h1>LearnMate AI</h1>
+        <h2>Student Registration</h2>
+
+        <input type="text" id="name"
+            placeholder="Enter your name">
+
+        <input type="email" id="email"
+            placeholder="Enter your email">
+
+        <input type="password" id="password"
+            placeholder="Create a password">
+
+        <br><br>
+
+        <button onclick="register()">Register</button>
+
+        <h3 id="result"></h3>
+
+        <button onclick="window.location.href='home.html'">
+            Back to Home
+        </button>
+    </div>
+
+    <script>
+        function register() {
+            let name = document.getElementById("name").value;
+            let email = document.getElementById("email").value;
+            let password = document.getElementById("password").value;
+
+            if (name === "" || email === "" || password === "") {
+                document.getElementById("result").innerHTML =
+                    "Please fill all fields!";
+            } else {
+                document.getElementById("result").innerHTML =
+                    "Welcome, " + name + "! Registration successful!";
+            }
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lesson 8 - JavaScript Events</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-color: lightyellow;
+            padding: 20px;
+        }
+
+        h1 {
+            color: blue;
+        }
+
+        button {
+            padding: 12px;
+            background-color: lightblue;
+            border: none;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Lesson 8: JavaScript Events</h1>
+
+    <p>An event happens when a user does something on a webpage.</p>
+
+    <button onclick="showMessage()">Click Me!</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+        function showMessage() {
+            document.getElementById("result").innerHTML =
+                "You clicked the button!";
+        }
+    </script>
+
+    <h2>Practice Quiz</h2>
+
+    <p>Which event happens when a user clicks a button?</p>
+
+    <button onclick="alert('Try again!')">A. onload</button>
+    <br><br>
+
+    <button onclick="alert('Correct! Well done!')">B. onclick</button>
+    <br><br>
+
+    <button onclick="alert('Try again!')">C. onclose</button>
+
+    <br><br>
+
+    <button onclick="window.location.href='home.html'">
+        Back to Home
+    </button>
+
+</body>
+</html>

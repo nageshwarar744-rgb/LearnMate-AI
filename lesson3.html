@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lesson 3 - JavaScript Basics</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f0ff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .box {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            max-width: 500px;
+            margin: auto;
+        }
+
+        button {
+            background: #6c4ce4;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            margin: 8px;
+        }
+
+        pre {
+            background: #222;
+            color: #00ff99;
+            padding: 15px;
+            text-align: left;
+            border-radius: 8px;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+    <h1>📘 Lesson 3</h1>
+    <h2>JavaScript Basics</h2>
+
+    <p>
+        JavaScript makes websites interactive.
+        It can respond when users click buttons.
+    </p>
+
+    <h3>Example Code</h3>
+
+    <pre>
+let name = "Student";
+alert("Hello " + name);
+    </pre>
+
+    <h3>Try JavaScript</h3>
+    <p>Click the button to see JavaScript in action.</p>
+
+    <button onclick="sayHello()">Run Code</button>
+
+    <h3 id="output">Your result will appear here.</h3>
+
+    <hr>
+
+    <h3>📝 Practice Quiz</h3>
+    <p>What is JavaScript used for?</p>
+
+    <button onclick="checkAnswer('a')">
+        A. Making websites interactive
+    </button>
+
+    <button onclick="checkAnswer('b')">
+        B. Only changing text color
+    </button>
+
+    <button onclick="checkAnswer('c')">
+        C. Creating images only
+    </button>
+
+    <h3 id="result"></h3>
+
+    <hr>
+
+    <button onclick="goHome()">⬅ Back to Home</button>
+</div>
+
+<script>
+    function sayHello() {
+        document.getElementById("output").textContent =
+            "🎉 Hello Student! JavaScript is working!";
+    }
+
+    function checkAnswer(answer) {
+        let result = document.getElementById("result");
+
+        if (answer === "a") {
+            result.textContent =
+                "🎉 Correct! Excellent work!";
+        } else {
+            result.textContent =
+                "❌ Try again. JavaScript makes websites interactive.";
+        }
+    }
+
+    function goHome() {
+        window.location.href = "home.html";
+    }
+</script>
+
+</body>
+</html>

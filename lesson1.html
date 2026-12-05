@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LearnMate AI - HTML Lesson 1</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f2ff;
+  color: #242044;
+}
+header {
+  background: linear-gradient(135deg,#5146e5,#8065ff);
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+header h1 {
+  margin: 5px;
+}
+.container {
+  padding: 20px;
+  max-width: 650px;
+  margin: auto;
+}
+.card {
+  background: white;
+  padding: 22px;
+  margin: 18px 0;
+  border-radius: 18px;
+  box-shadow: 0 4px 15px #ddd;
+}
+h2 {
+  color: #5146e5;
+}
+button {
+  background: #5146e5;
+  color: white;
+  border: none;
+  padding: 14px 22px;
+  border-radius: 10px;
+  font-size: 16px;
+  margin-top: 10px;
+}
+pre {
+  background: #211e35;
+  color: #a9f5c8;
+  padding: 16px;
+  border-radius: 10px;
+  overflow-x: auto;
+}
+textarea {
+  width: 100%;
+  height: 130px;
+  padding: 12px;
+  border-radius: 10px;
+  background: #211e35;
+  color: white;
+  font-size: 14px;
+}
+#output {
+  width: 100%;
+  height: 130px;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+.option {
+  display: block;
+  margin: 12px 0;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🚀 LearnMate AI</h1>
+  <p>Your Programming Journey Starts Here!</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+  <h2>📚 HTML Lesson 1</h2>
+  <h3>Welcome to HTML Basics!</h3>
+  <p>In this lesson, you will learn how to create your first webpage.</p>
+  <p>🎯 Level: Beginner</p>
+  <p>⏱️ Time: 10 minutes</p>
+</div>
+
+<div class="card">
+  <h2>1. What is HTML?</h2>
+  <p>HTML stands for HyperText Markup Language.</p>
+  <p>It is used to create the structure of webpages.</p>
+</div>
+
+<div class="card">
+  <h2>2. Basic HTML Structure</h2>
+  <p>Every HTML page starts with a basic structure:</p>
+
+<pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;My First Page&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Hello World!&lt;/h1&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+</div>
+
+<div class="card">
+  <h2>3. Try Coding! 💻</h2>
+  <p>Write your own HTML code below:</p>
+
+<textarea id="code">&lt;h1&gt;Hello World!&lt;/h1&gt;
+&lt;p&gt;I am learning HTML.&lt;/p&gt;</textarea>
+
+  <button onclick="runCode()">▶ Run Code</button>
+
+  <h3>Live Output:</h3>
+  <iframe id="output" title="Code output" sandbox=""></iframe>
+</div>
+
+<div class="card">
+  <h2>4. Practice Quiz 📝</h2>
+  <p><b>What does HTML stand for?</b></p>
+
+  <label class="option">
+    <input type="radio" name="answer" value="a">
+    HyperText Markup Language
+  </label>
+
+  <label class="option">
+    <input type="radio" name="answer" value="b">
+    HighText Machine Language
+  </label>
+
+  <label class="option">
+    <input type="radio" name="answer" value="c">
+    Home Tool Markup Language
+  </label>
+
+  <button onclick="checkAnswer()">Submit Answer</button>
+  <p id="result"></p>
+</div>
+
+<div class="card">
+  <h2>🎉 Lesson Complete!</h2>
+  <p>Great work! You have finished HTML Lesson 1.</p>
+  <button onclick="location.href='home.html'">
+    🏠 Back to Home
+  </button>
+</div>
+
+</div>
+
+<script>
+function runCode() {
+  const code = document.getElementById("code").value;
+  document.getElementById("output").srcdoc = code;
+}
+
+function checkAnswer() {
+  const answer = document.querySelector(
+    'input[name="answer"]:checked'
+  );
+  const result = document.getElementById("result");
+
+  if (!answer) {
+    result.textContent = "Please select an answer!";
+  } else if (answer.value === "a") {
+    result.textContent = "🎉 Correct! Excellent work!";
+  } else {
+    result.textContent = "❌ Try again! Read Lesson 1.";
+  }
+}
+</script>
+
+</body>
+</html>

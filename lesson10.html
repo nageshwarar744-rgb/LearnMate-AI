@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Personal Website</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-color: lightyellow;
+            margin: 0;
+        }
+
+        header {
+            background-color: purple;
+            color: white;
+            padding: 25px;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        .card {
+            background-color: white;
+            margin: 15px;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        button {
+            background-color: purple;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Personal Website</h1>
+        <p>Welcome to my website!</p>
+    </header>
+
+    <section>
+        <div class="card">
+            <h2>About Me</h2>
+            <p>Hello! I am learning web development.</p>
+        </div>
+
+        <div class="card">
+            <h2>My Skills</h2>
+            <p>HTML | CSS | JavaScript</p>
+        </div>
+
+        <div class="card">
+            <h2>My Goal</h2>
+            <p>I want to become a web developer!</p>
+        </div>
+
+        <button onclick="showMessage()">Click Me</button>
+
+        <h3 id="result"></h3>
+    </section>
+
+    <script>
+        function showMessage() {
+            document.getElementById("result").innerHTML =
+                "Thank you for visiting my website!";
+        }
+    </script>
+
+    <footer>
+        <p>Created using LearnMate AI</p>
+    </footer>
+
+    <h2>Final Quiz</h2>
+    <p>Which three technologies did you learn?</p>
+
+    <button onclick="alert('Try again!')">A. Word, Excel, Paint</button>
+    <br><br>
+
+    <button onclick="alert('Correct! You completed the course!')">
+        B. HTML, CSS, JavaScript
+    </button>
+    <br><br>
+
+    <button onclick="alert('Try again!')">C. Games, Music, Videos</button>
+
+    <br><br>
+
+    <button onclick="window.location.href='home.html'">
+        Back to Home
+    </button>
+
+</body>
+</html>

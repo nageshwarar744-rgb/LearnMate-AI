@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lesson 4 - HTML Forms</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f3f0ff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .box {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            max-width: 500px;
+            margin: auto;
+        }
+
+        input, textarea {
+            width: 90%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+
+        button {
+            background: #6c4ce4;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+<div class="box">
+    <h1>📘 Lesson 4</h1>
+    <h2>HTML Forms</h2>
+
+    <p>HTML forms collect information from users.</p>
+
+    <h3>Example Form</h3>
+
+    <form onsubmit="showMessage(event)">
+        <input type="text" placeholder="Enter your name" required>
+        <input type="email" placeholder="Enter your email" required>
+        <textarea placeholder="Write your message"></textarea>
+        <button type="submit">Submit</button>
+    </form>
+
+    <h3 id="result"></h3>
+
+    <hr>
+
+    <h3>Practice Quiz</h3>
+    <p>What is an HTML form used for?</p>
+
+    <button onclick="checkAnswer('a')">
+        A. Collecting user information
+    </button>
+
+    <button onclick="checkAnswer('b')">
+        B. Playing music
+    </button>
+
+    <button onclick="checkAnswer('c')">
+        C. Drawing pictures
+    </button>
+
+    <h3 id="quiz"></h3>
+
+    <button onclick="location.href='home.html'">
+        Back to Home
+    </button>
+</div>
+
+<script>
+    function showMessage(event) {
+        event.preventDefault();
+        document.getElementById("result").textContent =
+            "🎉 Form submitted successfully!";
+    }
+
+    function checkAnswer(answer) {
+        if (answer === "a") {
+            document.getElementById("quiz").textContent =
+                "🎉 Correct! Well done!";
+        } else {
+            document.getElementById("quiz").textContent =
+                "❌ Try again!";
+        }
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lesson 7 - JavaScript Functions</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-color: lightyellow;
+            padding: 20px;
+        }
+
+        h1 {
+            color: blue;
+        }
+
+        button {
+            padding: 12px;
+            background-color: lightblue;
+            border: none;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Lesson 7: JavaScript Functions</h1>
+
+    <p>A function is a block of code that performs a task.</p>
+
+    <button onclick="sayHello()">Click Me!</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+        function sayHello() {
+            document.getElementById("result").innerHTML =
+                "Hello! Welcome to LearnMate AI!";
+        }
+    </script>
+
+    <h2>Practice Quiz</h2>
+
+    <p>Which keyword is used to create a JavaScript function?</p>
+
+    <button onclick="alert('Try again!')">A. style</button>
+    <br><br>
+
+    <button onclick="alert('Correct! Well done!')">B. function</button>
+    <br><br>
+
+    <button onclick="alert('Try again!')">C. color</button>
+
+    <br><br>
+
+    <button onclick="window.location.href='home.html'">
+        Back to Home
+    </button>
+
+</body>
+</html>

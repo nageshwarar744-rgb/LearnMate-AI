@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnMate AI Assistant</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef0ff;
+            padding: 20px;
+        }
+        .container {
+            max-width: 500px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+        }
+        h1 {
+            color: #3949ab;
+            text-align: center;
+        }
+        input {
+            width: 95%;
+            padding: 12px;
+            margin-top: 15px;
+            border: 1px solid #aaa;
+            border-radius: 8px;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 12px;
+            background: #3949ab;
+            color: white;
+            border: none;
+            border-radius: 8px;
+        }
+        #answer {
+            margin-top: 20px;
+            padding: 12px;
+            background: #eef0ff;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+  
+<div style="text-align:center;">
+    <div style="font-size:55px; margin-bottom:10px;">
+        📘✨
+    </div>
+    <h1>LearnMate AI</h1>
+    <h3>Your Learning Assistant</h3>
+</div>
+
+<div class="container">
+    <h1>🤖 LearnMate AI</h1>
+    <h3>Your Learning Assistant</h3>
+
+    <p>Ask me an HTML or CSS question!</p>
+
+    <input type="text" id="question"
+    placeholder="Type your question here">
+
+    <button onclick="askQuestion()">Ask Question</button>
+
+    <div id="answer">
+        Your answer will appear here.
+    </div>
+</div>
+
+<script>
+function askQuestion() {
+    let q = document.getElementById("question")
+    .value.toLowerCase();
+
+    let answer = "Sorry! I don't know that yet. Try asking about HTML or CSS.";
+
+    if (q.includes("html")) {
+        answer = "HTML stands for HyperText Markup Language. It creates the structure of webpages.";
+    }
+    else if (q.includes("css")) {
+        answer = "CSS stands for Cascading Style Sheets. It makes webpages beautiful with colours, fonts and layouts.";
+    }
+    else if (q.includes("javascript")) {
+        answer = "JavaScript makes webpages interactive. It can respond to clicks and user actions.";
+    }
+    else if (q.includes("button")) {
+        answer = "The HTML button tag is <button>. It creates a clickable button.";
+    }
+    else if (q.includes("image")) {
+        answer = "The HTML image tag is <img>. It displays an image on a webpage.";
+    }
+    else if (q.includes("hello") || q.includes("hi")) {
+        answer = "Hello! 😊 Welcome to LearnMate AI. What would you like to learn today?";
+    }
+
+    document.getElementById("answer").innerText = answer;
+}
+</script>
+</body>
+</html>

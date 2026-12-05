@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LearnMate AI Certificate</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightyellow;
+            text-align: center;
+            padding: 20px;
+        }
+
+        input {
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid gray;
+        }
+
+        button {
+            background-color: purple;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            margin: 10px;
+        }
+
+        .certificate {
+            background-color: white;
+            border: 8px double purple;
+            padding: 30px 15px;
+            margin-top: 25px;
+        }
+
+        .certificate h1 {
+            color: purple;
+        }
+
+        #result {
+            display: none;
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+
+            .form, .home-button {
+                display: none;
+            }
+
+            #result {
+                display: block !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+<div class="form">
+
+    <div style="font-size:55px; margin-bottom:10px;">
+        📘✨
+    </div>
+
+    <h1>LearnMate AI</h1>
+    <h2>Certificate Generator</h2>
+    <div class="form">
+        <h1>LearnMate AI</h1>
+        <h2>Certificate Generator</h2>
+
+        <p>Enter your name:</p>
+
+        <input type="text" id="studentName"
+            placeholder="Your full name">
+
+        <br>
+
+        <button onclick="generateCertificate()">
+            Generate Certificate
+        </button>
+    </div>
+
+    <div id="result">
+        <div class="certificate">
+            <h1>Certificate of Completion</h1>
+
+            <p>This certificate is proudly presented to</p>
+
+            <h2 id="name"></h2>
+
+            <p>For completing the LearnMate AI beginner coding course.</p>
+
+            <h3>HTML | CSS | JavaScript</h3>
+
+            <p>Congratulations on your achievement!</p>
+
+            <p>LearnMate AI</p>
+        </div>
+
+        <button onclick="window.print()">
+            Print Certificate
+        </button>
+    </div>
+
+    <br>
+
+    <button class="home-button"
+        onclick="window.location.href='home.html'">
+        Back to Home
+    </button>
+
+    <script>
+        function generateCertificate() {
+            let student = document.getElementById("studentName").value;
+
+            if (student.trim() === "") {
+                alert("Please enter your name!");
+                return;
+            }
+
+            document.getElementById("name").innerHTML = student;
+            document.getElementById("result").style.display = "block";
+        }
+    </script>
+
+</body>
+</html>

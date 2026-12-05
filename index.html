@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+<link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#2563eb">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LearnMate AI</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f3f4ff;
+      color: #222;
+      text-align: center;
+    }
+
+    header {
+      background: #5146e5;
+      color: white;
+      padding: 25px;
+    }
+
+    h1 {
+      margin: 5px;
+    }
+
+    .container {
+      padding: 25px 18px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      margin: 15px 0;
+      border-radius: 15px;
+      box-shadow: 0 3px 12px #ddd;
+    }
+
+    button {
+      background: #5146e5;
+      color: white;
+      border: none;
+      padding: 12px 22px;
+      border-radius: 9px;
+      font-size: 16px;
+    }
+  </style>
+  <style>
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #eaf0ff, #f5eaff);
+    margin: 0;
+    padding: 20px;
+    color: #172554;
+}
+
+h1 {
+    text-align: center;
+    color: #312e81;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+}
+
+button {
+    background: #4338ca;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    margin: 5px;
+    cursor: pointer;
+}
+  </style>
+</head>
+
+<body>
+
+  <header>
+  <div style="text-align:center; padding:15px;">
+    
+<div style="text-align:center; padding:15px;">
+  <div style="font-size:65px;">📘✨</div>
+  <h2 style="color:#123B63; font-size:28px;">
+  </h2>
+  <p>Your Smart Learning Friend</p>
+</div>
+
+  </div>
+  <p>Your Smart Learning Friend</p>
+  
+  </header>
+  <button onclick="window.location.href='quiz.html'">
+    📝 Start Quiz
+  </button>
+
+  <div class="container">
+
+    <h2>Welcome to LearnMate</h2>
+    <p>Learn something new every day.</p>
+
+    <div class="card">
+      <h3>💻 Learn Coding</h3>
+      <p>Start learning programming.</p>
+      <button onclick="showMessage('Coding')">
+        Start Learning
+      </button>
+    </div>
+
+    <div class="card">
+      <h3>📚 Learn English</h3>
+      <p>Improve your English skills.</p>
+      <button onclick="showMessage('English')">
+        Start Learning
+      </button>
+    </div>
+
+    <div class="card">
+    <h3>🤖 AI Assistant</h3>
+    <p>Your smart learning companion.</p>
+    <button onclick="window.location.href='assistant.html'">
+        Explore AI Assistant
+    </button>
+    </div>
+
+  </div>
+
+  <script>
+    function showMessage(subject) {
+      alert("Welcome! Let's learn " + subject);
+    }
+  </script>
+  <div class="card">
+    <h3>📝 Student Registration</h3>
+    <p>Create your student account.</p>
+    <button onclick="window.location.href='register.html'">
+        Register Now
+    </button>
+  </div>
+<div class="card">
+    <h3>🔐 Student Login</h3>
+    <p>Access your learning dashboard.</p>
+    <button onclick="window.location.href='login.html'">
+        Login Now
+    </button>
+  <div class="card">
+    <h3>📊 Student Dashboard</h3>
+    <p>View your learning activities.</p>
+    <button onclick="window.location.href='dashboard.html'">
+        Open Dashboard
+    </button>
+  </div>
+ <div class="card">
+    <h3>📚 Learning Lessons</h3>
+    <p>Choose your lesson and start learning.</p>
+
+    <button onclick="window.location.href='lesson1.html'">
+        Start Lesson 1
+    </button>
+ </div>
+  <div class="card">
+    <h3>📖 All Lessons</h3>
+    <p>Choose any lesson from 1 to 10.</p>
+
+    <button onclick="window.location.href='lesson1.html'">Lesson 1</button>
+    <button onclick="window.location.href='lesson2.html'">Lesson 2</button>
+    <button onclick="window.location.href='lesson3.html'">Lesson 3</button>
+    <button onclick="window.location.href='lesson4.html'">Lesson 4</button>
+    <button onclick="window.location.href='lesson5.html'">Lesson 5</button>
+    <button onclick="window.location.href='lesson6.html'">Lesson 6</button>
+    <button onclick="window.location.href='lesson7.html'">Lesson 7</button>
+    <button onclick="window.location.href='lesson8.html'">Lesson 8</button>
+    <button onclick="window.location.href='lesson9.html'">Lesson 9</button>
+    <button onclick="window.location.href='lesson10.html'">Lesson 10</button>
+  </div>
+  <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js");
+  });
+}
+  </script>
+</div>
+</body>
+</html>
+
+

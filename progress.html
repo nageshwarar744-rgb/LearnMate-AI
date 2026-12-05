@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Course Progress</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightyellow;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .box {
+            background-color: white;
+            padding: 20px;
+            border-radius: 12px;
+        }
+
+        button {
+            background-color: purple;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 8px;
+        }
+
+        .lesson {
+            margin: 12px;
+        }
+
+        #bar {
+            background-color: lightgray;
+            height: 20px;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        #fill {
+            background-color: green;
+            height: 20px;
+            width: 0%;
+        }
+    </style>
+</head>
+<body>
+  <body>
+
+    <div style="font-size:55px; margin-bottom:10px;">
+        📘✨
+    </div>
+
+    <h1>LearnMate AI</h1>
+    <h2>My Course Progress</h2>
+
+    <h1>LearnMate AI</h1>
+    <h2>My Course Progress</h2>
+
+    <div class="box">
+
+        <p id="count">Completed: 0 / 10</p>
+
+        <div id="bar">
+            <div id="fill"></div>
+        </div>
+
+        <h3 id="percentage">0%</h3>
+
+        <div id="lessons"></div>
+
+        <button onclick="window.location.href='home.html'">
+            Back to Home
+        </button>
+    </div>
+
+    <script>
+        let completed = [];
+
+        function updateProgress() {
+            let count = completed.length;
+            let percent = count * 10;
+
+            document.getElementById("count").innerHTML =
+                "Completed: " + count + " / 10";
+
+            document.getElementById("fill").style.width =
+                percent + "%";
+
+            document.getElementById("percentage").innerHTML =
+                percent + "%";
+        }
+
+        let list = document.getElementById("lessons");
+
+        for (let i = 1; i <= 10; i++) {
+            let item = document.createElement("div");
+            item.className = "lesson";
+
+            item.innerHTML =
+                "Lesson " + i +
+                ' <input type="checkbox" onchange="markDone(' + i + ', this.checked)">';
+
+            list.appendChild(item);
+        }
+
+        function markDone(number, checked) {
+            if (checked && !completed.includes(number)) {
+                completed.push(number);
+            }
+
+            if (!checked) {
+                completed = completed.filter(function(item) {
+                    return item !== number;
+                });
+            }
+
+            updateProgress();
+        }
+    </script>
+
+</body>
+</html>
