@@ -1,92 +1,89 @@
 
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Student Login</title>
-    <style>
-        body {
-            font-family: Arial;
-            background-color: lightyellow;
-            text-align: center;
-            padding: 20px;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LearnMate AI - Login</title>
 
-        .box {
-            background-color: white;
-            padding: 25px;
-            border-radius: 15px;
-            max-width: 350px;
-            margin: auto;
-        }
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #e0e7ff, #f5eaff);
+  text-align: center;
+  padding: 25px 15px;
+  color: #312e81;
+}
 
-        input {
-            width: 90%;
-            padding: 12px;
-            margin: 10px;
-            border: 1px solid gray;
-            border-radius: 8px;
-        }
+.box {
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  max-width: 350px;
+  margin: 30px auto;
+  box-shadow: 0 5px 18px #ccc;
+}
 
-        button {
-            background-color: purple;
-            color: white;
-            padding: 12px 20px;
-            border: none;
-            border-radius: 8px;
-        }
-    </style>
+input {
+  width: 90%;
+  box-sizing: border-box;
+  padding: 13px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button {
+  background: #4338ca;
+  color: white;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 8px;
+  margin: 8px;
+  cursor: pointer;
+}
+</style>
 </head>
+
 <body>
 
-    <div class="box">
-      <div class="box">
-
-  <div style="font-size:55px; margin-bottom:10px;">
-    📘✨
-  </div>
-
+<div class="box">
+  <div style="font-size:55px;">📘✨</div>
   <h1>LearnMate AI</h1>
   <h2>Student Login</h2>
-        <h1>LearnMate AI</h1>
-        <h2>Student Login</h2>
 
-        <input type="email" id="email"
-            placeholder="Enter your email">
+  <input type="email" id="email" placeholder="Enter your email">
+  <input type="password" id="password" placeholder="Enter your password">
 
-        <input type="password" id="password"
-            placeholder="Enter your password">
+  <br>
 
-        <br><br>
+  <button onclick="login()">Login</button>
 
-        <button onclick="login()">Login</button>
+  <h3 id="result"></h3>
 
-        <h3 id="result"></h3>
+  <p>New student?</p>
+  <button onclick="location.href='register.html'">Register</button>
 
-        <button onclick="window.location.href='register.html'">
-            Register
-        </button>
+  <br>
+  <button onclick="location.href='index.html'">Back to Home</button>
+</div>
 
-        <br><br>
+<script>
+function login() {
+  let email = document.getElementById("email").value.trim();
+  let password = document.getElementById("password").value;
 
-        <button onclick="window.location.href='home.html'">
-            Back to Home
-        </button>
-    </div>
+  if (!email || !password) {
+    document.getElementById("result").innerText =
+      "Please fill all fields!";
+    return;
+  }
 
-    <script>
-        function login() {
-            let email = document.getElementById("email").value;
-            let password = document.getElementById("password").value;
-
-            if (email === "" || password === "") {
-                document.getElementById("result").innerHTML =
-                    "Please fill all fields!";
-            } else {
-                document.getElementById("result").innerHTML =
-                    "Login button works! Welcome to LearnMate AI!";
-            }
-        }
-    </script>
+  document.getElementById("result").innerText =
+    "Login demo successful! Welcome to LearnMate AI!";
+}
+</script>
 
 </body>
 </html>
