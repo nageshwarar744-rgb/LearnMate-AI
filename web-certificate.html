@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LearnMate AI - Web Development Certificate</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #eef2ff;
+  text-align: center;
+  padding: 20px;
+}
+.certificate {
+  background: white;
+  border: 8px double #263c8c;
+  padding: 30px 15px;
+  max-width: 650px;
+  margin: 20px auto;
+}
+h1 { color: #263c8c; }
+.name {
+  font-size: 28px;
+  color: #111;
+  border-bottom: 2px solid #263c8c;
+  display: inline-block;
+  padding: 10px;
+}
+input {
+  padding: 12px;
+  width: 80%;
+  max-width: 300px;
+  margin: 10px;
+}
+button {
+  padding: 12px 20px;
+  background: #263c8c;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  margin: 8px;
+}
+@media print {
+  body { background: white; }
+  input, .controls { display: none; }
+  .certificate { margin: 0 auto; }
+}
+</style>
+</head>
+<body>
+
+<h2>LearnMate AI</h2>
+<div class="controls">
+  <p>Enter your name to generate your certificate</p>
+  <input id="studentName" placeholder="Enter your full name">
+  <br>
+  <button onclick="generateCertificate()">Generate Certificate</button>
+</div>
+
+<div class="certificate">
+  <h1>🏆 CERTIFICATE</h1>
+  <h2>OF COMPLETION</h2>
+  <p>This certificate is proudly presented to</p>
+  <h2 class="name" id="displayName">Student Name</h2>
+  <p>For successfully completing the</p>
+  <h2>Web Development Course</h2>
+  <p>HTML • CSS • JavaScript</p>
+  <p>Learn, Practice and Grow!</p>
+  <br>
+  <p>________________________</p>
+  <p>LearnMate AI</p>
+  <p id="certDate"></p>
+</div>
+
+<div class="controls">
+  <button onclick="window.print()">Print / Download Certificate</button>
+</div>
+
+<script>
+function generateCertificate() {
+  const name = document.getElementById("studentName").value.trim();
+
+  if (name === "") {
+    alert("Please enter your name!");
+    return;
+  }
+
+  document.getElementById("displayName").textContent = name;
+  document.getElementById("certDate").textContent =
+    "Date: " + new Date().toLocaleDateString();
+}
+</script>
+
+</body>
+</html>

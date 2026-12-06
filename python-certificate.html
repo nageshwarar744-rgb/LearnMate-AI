@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Python Certificate - LearnMate AI</title>
+<style>
+body {
+  font-family: Arial;
+  background: #10152f;
+  padding: 20px;
+  text-align: center;
+}
+.certificate {
+  background: #fffdf2;
+  color: #222;
+  border: 8px double #d4a017;
+  padding: 30px 15px;
+  border-radius: 10px;
+  max-width: 650px;
+  margin: auto;
+}
+h1 { color: #bd8b00; }
+h2 { color: #263b70; }
+input {
+  padding: 12px;
+  width: 80%;
+  max-width: 300px;
+  margin: 12px;
+}
+button {
+  padding: 12px 20px;
+  background: #2455c5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  margin: 8px;
+}
+@media print {
+  body { background: white; padding: 0; }
+  .certificate { border: 8px double #d4a017; }
+  .controls { display: none; }
+}
+</style>
+</head>
+<body>
+
+<div class="certificate">
+<h1>🏆 CERTIFICATE</h1>
+<h2>OF COMPLETION</h2>
+<p>This certificate is proudly presented to</p>
+
+<h2 id="studentName">Student Name</h2>
+
+<p>For successfully completing</p>
+<h2>Python Programming Course</h2>
+
+<p>LearnMate AI</p>
+<p>Keep Learning. Keep Growing!</p>
+<p>________________________</p>
+<p>LearnMate AI</p>
+<p id="certDate"></p>
+</div>
+
+<div class="controls">
+<input id="nameInput" placeholder="Enter Student Name">
+<br>
+<button onclick="generateCertificate()">Generate Certificate</button>
+<button onclick="window.print()">Download / Print Certificate</button>
+</div>
+
+<script>
+function generateCertificate() {
+  let name = document.getElementById("nameInput").value.trim();
+  if (!name) {
+    alert("Please enter your name");
+    return;
+  }
+  document.getElementById("studentName").textContent = name;
+  document.getElementById("certDate").textContent =
+    "Date: " + new Date().toLocaleDateString();
+}
+</script>
+
+</body>
+</html>
