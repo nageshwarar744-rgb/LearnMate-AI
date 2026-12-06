@@ -1,100 +1,90 @@
 
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Student Dashboard</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LearnMate AI - Login</title>
 
-    <style>
-        body {
-            font-family: Arial;
-            background-color: lightyellow;
-            text-align: center;
-            padding: 20px;
-        }
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #e0e7ff, #f5eaff);
+  text-align: center;
+  padding: 25px 15px;
+  color: #312e81;
+}
 
-        header {
-            background-color: purple;
-            color: white;
-            padding: 20px;
-            border-radius: 12px;
-        }
+.box {
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  max-width: 350px;
+  margin: 30px auto;
+  box-shadow: 0 5px 18px #ccc;
+}
 
-        .card {
-            background-color: white;
-            padding: 20px;
-            margin: 15px 0;
-            border-radius: 12px;
-        }
+input {
+  width: 90%;
+  box-sizing: border-box;
+  padding: 13px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
 
-        button {
-            background-color: purple;
-            color: white;
-            padding: 12px 20px;
-            border: none;
-            border-radius: 8px;
-        }
-    </style>
+button {
+  background: #4338ca;
+  color: white;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 8px;
+  margin: 8px;
+  cursor: pointer;
+}
+</style>
 </head>
 
 <body>
 
-    <header>
-      <header>
-  <div style="font-size:55px; margin-bottom:10px;">
-    📘✨
-  </div>
+<div class="box">
+  <div style="font-size:55px;">📘✨</div>
   <h1>LearnMate AI</h1>
-  <h2>Student Dashboard</h2>
-      </header>
-        <h1>LearnMate AI</h1>
-        <h2>Student Dashboard</h2>
-    </header>
+  <h2>Student Login</h2>
 
-    <div class="card">
-        <h2>Welcome, Student!</h2>
-        <p>Happy learning!</p>
-    </div>
+  <input type="email" id="email" placeholder="Enter your email">
+  <input type="password" id="password" placeholder="Enter your password">
 
-    <div class="card">
-        <h2>My Course</h2>
-        <p>HTML, CSS and JavaScript</p>
-        <h3>10 Lessons</h3>
-        <p>Course completed: 100%</p>
-    </div>
+  <br>
 
-    <div class="card">
-        <h2>My Learning</h2>
-        <p>Keep practising every day!</p>
-    </div>
+  <button onclick="login()">Login</button>
 
-    <button onclick="window.location.href='home.html'">
-        Go to Lessons
-    </button>
-<div style="text-align:center;margin:20px;">
-  <a href="premium.html" style="
-  background:#2455c5;
-  color:white;
-  padding:14px 25px;
-  border-radius:10px;
-  text-decoration:none;
-  font-weight:bold;">
-  👑 Explore Premium
-  </a>
+  <h3 id="result"></h3>
+
+  <p>New student?</p>
+  <button onclick="location.href='register.html'">Register</button>
+
+  <br>
+  <button onclick="location.href='index.html'">Back to Home</button>
 </div>
-  
-<div style="text-align:center; margin:20px;">
-  <a href="public/premium.html" style="display:block;background:#2455c5;color:white;padding:14px;margin:12px;border-radius:10px;text-decoration:none;font-weight:bold;">
-    👑 Premium Plans
-  </a>
 
-  <a href="public/premium-courses.html" style="display:block;background:#16865c;color:white;padding:14px;margin:12px;border-radius:10px;text-decoration:none;font-weight:bold;">
-    📚 Premium Courses
-  </a>
+<script>
+function login() {
+  let email = document.getElementById("email").value.trim();
+  let password = document.getElementById("password").value;
 
-  <a href="public/python-course.html" style="display:block;background:#b47b13;color:white;padding:14px;margin:12px;border-radius:10px;text-decoration:none;font-weight:bold;">
-    🐍 Python Course
-  </a>
-</div>
+  if (!email || !password) {
+    document.getElementById("result").innerText =
+      "Please fill all fields!";
+    return;
+  }
+
+  document.getElementById("result").innerText =
+    "Login demo successful! Welcome to LearnMate AI!";
+}
+</script>
 
 </body>
 </html>
+
