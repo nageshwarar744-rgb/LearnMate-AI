@@ -1,90 +1,141 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LearnMate AI - Login</title>
-
+<title>LearnMate AI - Dashboard</title>
 <style>
 body {
   font-family: Arial, sans-serif;
   background: linear-gradient(135deg, #e0e7ff, #f5eaff);
-  text-align: center;
-  padding: 25px 15px;
+  margin: 0;
+  padding: 15px;
   color: #312e81;
+  text-align: center;
 }
-
-.box {
-  background: white;
-  padding: 25px;
-  border-radius: 18px;
-  max-width: 350px;
-  margin: 30px auto;
-  box-shadow: 0 5px 18px #ccc;
-}
-
-input {
-  width: 90%;
-  box-sizing: border-box;
-  padding: 13px;
-  margin: 10px 0;
-  border: 1px solid #ccc;
-  border-radius: 8px;
-}
-
-button {
-  background: #4338ca;
+header {
+  background: linear-gradient(135deg, #312e81, #6366f1);
   color: white;
-  padding: 12px 22px;
+  padding: 22px 10px;
+  border-radius: 15px;
+}
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 15px;
+  max-width: 700px;
+  margin: 20px auto;
+}
+.card {
+  background: white;
+  padding: 18px 10px;
+  border-radius: 13px;
+  box-shadow: 0 3px 12px #ccc;
+}
+button {
+  background: #5146e5;
+  color: white;
   border: none;
+  padding: 11px;
   border-radius: 8px;
-  margin: 8px;
-  cursor: pointer;
+  width: 100%;
+  font-size: 14px;
+}
+h3 { color: #4338ca; }
+a { text-decoration: none; }
+.logout {
+  max-width: 180px;
+  margin: 15px auto;
 }
 </style>
 </head>
-
 <body>
 
-<div class="box">
-  <div style="font-size:55px;">📘✨</div>
-  <h1>LearnMate AI</h1>
-  <h2>Student Login</h2>
+<header>
+  <h1>🎓 LearnMate AI</h1>
+  <p>Your Smart Learning Friend</p>
+  <h2>Student Dashboard</h2>
+  <p id="studentName">Welcome Student!</p>
+</header>
 
-  <input type="email" id="email" placeholder="Enter your email">
-  <input type="password" id="password" placeholder="Enter your password">
+<div class="container">
 
-  <br>
+  <div class="card">
+    <h3>📚 Learning Lessons</h3>
+    <button onclick="location.href='lesson1.html'">Start Learning</button>
+  </div>
 
-  <button onclick="login()">Login</button>
+  <div class="card">
+    <h3>🧠 Start Quiz</h3>
+    <button onclick="location.href='quiz.html'">Open Quiz</button>
+  </div>
 
-  <h3 id="result"></h3>
+  <div class="card">
+    <h3>🤖 AI Assistant</h3>
+    <button onclick="location.href='assistant.html'">Open Assistant</button>
+  </div>
 
-  <p>New student?</p>
-  <button onclick="location.href='register.html'">Register</button>
+  <div class="card">
+    <h3>📊 My Progress</h3>
+    <button onclick="location.href='progress.html'">View Progress</button>
+  </div>
 
-  <br>
+  <div class="card">
+    <h3>🏆 Certificate</h3>
+    <button onclick="location.href='certificate.html'">Open Certificate</button>
+  </div>
+
+  <div class="card">
+    <h3>⭐ Premium Courses</h3>
+    <button onclick="location.href='premium-courses.html'">Explore Premium</button>
+  </div>
+
+  <div class="card">
+    <h3>💎 Premium Plans</h3>
+    <button onclick="location.href='premium.html'">View Plans</button>
+  </div>
+
+  <div class="card">
+    <h3>🐍 Python Course</h3>
+    <button onclick="location.href='python-course.html'">Learn Python</button>
+  </div>
+
+  <div class="card">
+    <h3>🌐 Web Development</h3>
+    <button onclick="location.href='web-course.html'">Learn Web</button>
+  </div>
+
+  <div class="card">
+    <h3>🤖 AI Course</h3>
+    <button onclick="location.href='ai-course.html'">Learn AI</button>
+  </div>
+
+  <div class="card">
+    <h3>🗣️ English Communication</h3>
+    <button onclick="location.href='english-course.html'">Learn English</button>
+  </div>
+
+  <div class="card">
+    <h3>📢 Digital Marketing</h3>
+    <button onclick="location.href='digital-marketing-course.html'">Learn Marketing</button>
+  </div>
+
+</div>
+
+<div class="logout">
+  <button onclick="location.href='login.html'">Logout</button>
+  <br><br>
   <button onclick="location.href='index.html'">Back to Home</button>
 </div>
 
 <script>
-function login() {
-  let email = document.getElementById("email").value.trim();
-  let password = document.getElementById("password").value;
-
-  if (!email || !password) {
-    document.getElementById("result").innerText =
-      "Please fill all fields!";
-    return;
-  }
-
-  document.getElementById("result").innerText =
-    "Login demo successful! Welcome to LearnMate AI!";
+const name = localStorage.getItem("studentName");
+if (name) {
+  document.getElementById("studentName").innerText =
+    "Welcome, " + name + "!";
 }
 </script>
 
 </body>
 </html>
-
